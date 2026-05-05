@@ -1,31 +1,34 @@
-# The Vision — From Fragile Code to Quality Intelligence
+# Welcome to Testergizer Open Core (Maestro)
 
-We have all been there. You are a software architect or a senior engineer standing over a system you helped build, but it no longer feels like yours. It feels like a **fragile machine**: a collection of precarious dependencies and "spaghetti" logic where a single change in a CSS selector or a minor API refactor sends a cascade of red through your CI/CD pipeline.
+The high-performance integration engine for the **Quality Intelligence (QI)** paradigm.
 
-The industry tells you the solution is more "testing." But they define testing as a frantic treadmill of writing imperative scripts to catch yesterday's bugs. They focus on the "noise" of Jira tickets while the structural health of the application quietly decays. This isn't quality: it is a desperate attempt to survive maintenance debt.
+Testergizer Maestro is a deterministic governance engine designed to transform how software architects evaluate system behavior. By moving away from fragile imperative scripting and toward structured JSON mapping, Testergizer Maestro provides absolute transparency and physical proof of system integrity across architectural boundaries.
 
-**Testergizer was born from a refusal to accept this status quo.**
-
-### The Architect's Pain: The Trap of Fragility
-Traditional automation is built on a foundation of sand. We spend 80% of our time patching "flaky" scripts and 20% actually evaluating system behavior. This fragility creates a culture of fear: fear of refactoring, fear of deployment, and a total lack of **Structural Confidence**. 
-
-When managers say that "maintaining the crap their teams produced" is their biggest obstacle, they are admitting that their testing paradigm has failed. They are counting blunders in a game they've already lost, rather than playing a strategic game of chess where every move is governed by a deeper architectural logic.
-
-### The Paradigm Shift: Quality Intelligence (QI)
-**Quality Intelligence** is a shift from "Bug Hunting" to **Predictive Health Monitoring.** It is the realization that a system's quality isn't defined by the absence of mistakes, but by the integrity of its behavior across architectural boundaries.
-
-* **Stop Scripting. Start Mapping.** We don't write scripts that "act like humans." We create maps that describe how the system is supposed to breathe.
-* **Structural Confidence.** We move away from the "noise" of daily tickets and focus on the "heavy stuff": the core behavioral patterns that define the system's soul.
-* **Deterministic Truth.** In a world obsessed with "Probabilistic AI" (what we call **Ludicrous Lying Machines** that guess how to write code), Quality Intelligence relies on **Authentic Intelligence (AuI)**. We capture how the system *actually* behaves, not how a model thinks it *might* behave.
-
-### The Ecosystem: Maestro, AweMG, and Decisys
-To realize this vision, we have built a three layered ecosystem:
-
-1.  **Maestro (The Open Core):** The high performance integrator. It is the engine that takes your "assembly parts" and transforms them into a live, auditable execution thread. It provides the **Physical Proof**.
-2.  **AweMG (The Governance Layer):** The "Master Governance" engine. Utilizing the **AweMG Sniffer**, it handles multidimensional analysis and provides **Continuous Intelligence** through passive observation. At the moment, AweMG is specifically the **Project Studio**.
-3.  **Decisys (The Decision Layer):** The final tier. It translates technical telemetry into **Business Risk Analysis**, providing a mathematically grounded "Go/No-Go" for every release.
-
-> **Note on Technical Philosophy:** You may wonder why we have chosen JSON as our primary interface instead of more traditional "English like" scripting languages. To understand the architectural necessity of this choice, see **Appendix A: The Architecture of Truth**.
-
+[Explore the Source: Testergizer Open Core Repository](https://github.com/rundom-tech/testergizer-open-core.git)
 ---
-**© 2026 RunDOM Technologies. All rights reserved.**
+
+## Quick Start
+
+### Installation
+Testergizer Open Core (Maestro) is a scoped global package. Install the core engine followed by the necessary Playwright executors:
+
+```bash
+npm install -g @rundom-tech/testergizer-open-core
+npx playwright install
+```
+
+## Pre-Flight Check
+Validate the logical integrity of your execution graph without physical side effects using the structural validation-only engine:
+```bash
+testergizer run [your-suite] --engine testergizer
+```
+
+## Core Resources
+[Official Landing Page](https://testergizer.ai): (Coming Soon)
+
+[GitHub Repository](https://github.com/rundom-tech/testergizer-open-core.git): Explore the Open Core source code.
+
+## Context & Community
+[Beyond Quality: Testing for Confidence](https://www.linkedin.com/pulse/beyond-quality-testing-confidence-meir-bar-tal-mepbe/): Read the foundational articles on the Quality Intelligence paradigm.
+
+[Meir Bar-Tal's LinkedIn Profile](https://www.linkedin.com/in/meirbartal/): The mind behind Testergizer
