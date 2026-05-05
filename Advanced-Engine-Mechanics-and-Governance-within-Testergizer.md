@@ -16,6 +16,3 @@ While the UI, API, and FS layers are active, development is underway to expand t
 
 *   **DB Addon (01000)**: This will allow for direct state assertion and database level validation.
 *   **EMAIL Addon (10000)**: This is designed to enable asynchronous interception of notifications and MFA flows.
-
----
-**© 2026 RunDOM Technologies. All rights reserved.**
