@@ -27,6 +27,3 @@ For the UI layer ($00001$), Maestro utilizes Microsoft Playwright. We refer to i
 As the project moves through its beta phase, several advanced validation features are slated for the engine:
 *   **Logical-to-Physical Resolution**: Development is planned for the validator to verify that every Logical Identifier used in your tests has a corresponding Physical Address defined in the CTR before execution begins.
 *   **Variable Lifecycle Analysis**: Future updates will enable the engine to trace the data flow and confirm that every Injected variable has a preceding Extraction step.
-
----
-**© 2026 RunDOM Technologies. All rights reserved.**
