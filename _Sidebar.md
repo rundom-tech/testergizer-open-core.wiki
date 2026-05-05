@@ -1,10 +1,7 @@
 ## Testergizer Wiki
 
-* [[Home]]
-
-## Foundations
-
 * [[From QA to Quality Intelligence]]
+* [[The Anatomy of a Testergizer Automation Project]]
 * [[Determinism over Heuristics]]
 * [[Tests as Structured Evidence]]
 
