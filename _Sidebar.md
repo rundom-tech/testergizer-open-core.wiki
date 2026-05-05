@@ -1,6 +1,6 @@
 ## Testergizer Wiki
 
-* [[From QA to Quality Intelligence]]
+* [[The Strategic Vision and Philosophy of Testergizer Open Core (Maestro)e]]
 * [[The Anatomy of a Testergizer Automation Project]]
 * [[Determinism over Heuristics]]
 * [[Tests as Structured Evidence]]
