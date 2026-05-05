@@ -1,67 +1,31 @@
-# Testergizer Wiki
+# The Vision — From Fragile Code to Quality Intelligence
 
-This Wiki documents the thinking behind Testergizer.
+We have all been there. You are a software architect or a senior engineer standing over a system you helped build, but it no longer feels like yours. It feels like a **fragile machine**: a collection of precarious dependencies and "spaghetti" logic where a single change in a CSS selector or a minor API refactor sends a cascade of red through your CI/CD pipeline.
 
-It is intentionally not a user manual.
+The industry tells you the solution is more "testing." But they define testing as a frantic treadmill of writing imperative scripts to catch yesterday's bugs. They focus on the "noise" of Jira tickets while the structural health of the application quietly decays. This isn't quality: it is a desperate attempt to survive maintenance debt.
 
-The purpose of this space is to explain why Testergizer is built the way it is, what principles guide its design, and which constraints are considered non-negotiable.
+**Testergizer was born from a refusal to accept this status quo.**
 
-If you are looking for:
+### The Architect's Pain: The Trap of Fragility
+Traditional automation is built on a foundation of sand. We spend 80% of our time patching "flaky" scripts and 20% actually evaluating system behavior. This fragility creates a culture of fear: fear of refactoring, fear of deployment, and a total lack of **Structural Confidence**. 
 
-* Installation instructions
-* CLI usage
-* Examples or quick starts
+When managers say that "maintaining the crap their teams produced" is their biggest obstacle, they are admitting that their testing paradigm has failed. They are counting blunders in a game they've already lost, rather than playing a strategic game of chess where every move is governed by a deeper architectural logic.
 
-Refer to the repository README.md.
+### The Paradigm Shift: Quality Intelligence (QI)
+**Quality Intelligence** is a shift from "Bug Hunting" to **Predictive Health Monitoring.** It is the realization that a system's quality isn't defined by the absence of mistakes, but by the integrity of its behavior across architectural boundaries.
 
-# What this Wiki covers
+* **Stop Scripting. Start Mapping.** We don't write scripts that "act like humans." We create maps that describe how the system is supposed to breathe.
+* **Structural Confidence.** We move away from the "noise" of daily tickets and focus on the "heavy stuff": the core behavioral patterns that define the system's soul.
+* **Deterministic Truth.** In a world obsessed with "Probabilistic AI" (what we call **Ludicrous Lying Machines** that guess how to write code), Quality Intelligence relies on **Authentic Intelligence (AuI)**. We capture how the system *actually* behaves, not how a model thinks it *might* behave.
 
-This Wiki focuses on:
+### The Ecosystem: Maestro, AweMG, and Decisys
+To realize this vision, we have built a three layered ecosystem:
 
-* **Quality Intelligence as a discipline**
-How Testergizer interprets quality beyond pass/fail automation.
+1.  **Maestro (The Open Core):** The high performance integrator. It is the engine that takes your "assembly parts" and transforms them into a live, auditable execution thread. It provides the **Physical Proof**.
+2.  **AweMG (The Governance Layer):** The "Master Governance" engine. Utilizing the **AweMG Sniffer**, it handles multidimensional analysis and provides **Continuous Intelligence** through passive observation. At the moment, AweMG is specifically the **Project Studio**.
+3.  **Decisys (The Decision Layer):** The final tier. It translates technical telemetry into **Business Risk Analysis**, providing a mathematically grounded "Go/No-Go" for every release.
 
-* **Architectural principles**
-Determinism, structured evidence, and explicit trade-offs.
+> **Note on Technical Philosophy:** You may wonder why we have chosen JSON as our primary interface instead of more traditional "English like" scripting languages. To understand the architectural necessity of this choice, see **Appendix A: The Architecture of Truth**.
 
-* **Design decisions**
-Why certain approaches were chosen — and why others were explicitly rejected.
-
-* **Contribution boundaries**
-What belongs in the Open Core, what does not, and how to propose extensions responsibly.
-
-This content is aimed at:
-
-* Contributors
-* Architects
-* Advanced users
-Teams evaluating Testergizer’s philosophy, not just its features
-
-# Scope and constraints
-
-The Wiki intentionally avoids:
-
-* Tutorials
-* Step-by-step guides
-* Marketing language
-* Roadmaps or promises
-
-Those constraints are deliberate.
-The goal is clarity, not persuasion.
-
-# Suggested reading order
-
-**1. From QA to Quality Intelligence**: Establishes the conceptual foundation.
-
-**2. Determinism over Heuristics**: Explains a core design constraint.
-
-**3. Tests as Structured Evidence**: Frames how Testergizer treats tests and results.
-
-**4. Design Decisions**: Documents important architectural trade-offs.
-
-# Evolution
-
-This Wiki is a living document.
-It may evolve independently of releases as understanding deepens and the system matures.
-
-Changes here reflect thinking, not versioned behavior.
+---
+**© 2026 RunDOM Technologies. All rights reserved.**
