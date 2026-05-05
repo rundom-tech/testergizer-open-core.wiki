@@ -4,3 +4,5 @@
 * [[The Anatomy of a Testergizer Automation Project]]
 * [[The Architecture and Core Mechanics of Testergizer's Engines]]
 * [[Advanced Engine Mechanics and Governance within Testergizer]]
+* [[The Central Target Registry and the Vision for Forensic Proof]]
+
