@@ -6,4 +6,5 @@
 * [[Advanced Engine Mechanics and Governance within Testergizer]]
 * [[The Central Target Registry and the Vision for Forensic Proof]]
 * [[Command Line Interface (CLI) Governance and Command Reference]]
+* [[Continuous Intelligence: Evidence, Analytics, and Monitoring]]
 
