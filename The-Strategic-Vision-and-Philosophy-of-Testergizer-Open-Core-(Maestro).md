@@ -26,6 +26,3 @@ To realize this vision, we have built a three layered ecosystem:
 3.  **Decisys (The Decision Layer):** The final tier. It translates technical telemetry into **Business Risk Analysis**, providing a mathematically grounded "Go/No-Go" for every release.
 
 > **Note on Technical Philosophy:** You may wonder why we have chosen JSON as our primary interface instead of more traditional "English like" scripting languages. To understand the architectural necessity of this choice, see **Appendix A: The Architecture of Truth**.
-
----
-**© 2026 RunDOM Technologies. All rights reserved.**
