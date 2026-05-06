@@ -13,7 +13,7 @@
 * [[The Architect's Handbook: Practical Guidance and Patterns]]
 
 ### IV. Execution & Intelligence
-* [[Command Line Interface (CLI) Governance and Command Reference]][cite: 1]
+* [[Command Line Interface (CLI) Governance and Command Reference]]
 * [[Continuous Intelligence: Evidence, Analytics, and Monitoring]]
 
 ### V. Appendices
