@@ -1,7 +1,5 @@
 ## Testergizer Wiki
 
-## Testergizer Wiki
-
 ### I. Foundations
 * [[The Strategic Vision and Philosophy of Testergizer Open Core (Maestro)]]
 
