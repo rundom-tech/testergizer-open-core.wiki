@@ -24,7 +24,7 @@ testergizer run [your-suite] --engine testergizer
 ```
 
 ## Core Resources
-[Official Landing Page](https://testergizer.ai): (Coming Soon)
+[Official Landing Page](https://testergizer.ai): Testergizer. Stop Scripting. Start Mapping!
 
 [GitHub Repository](https://github.com/rundom-tech/testergizer-open-core.git): Explore the Open Core source code.
 
