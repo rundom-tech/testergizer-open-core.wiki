@@ -9,3 +9,6 @@
 * [[Continuous Intelligence: Evidence, Analytics, and Monitoring]]
 * [[The Architect's Handbook: Practical Guidance and Patterns]]
 
+## Appendices
+* [[Appendix A: The Architecture of Truth (The Rejection of DSLs)]]
+
