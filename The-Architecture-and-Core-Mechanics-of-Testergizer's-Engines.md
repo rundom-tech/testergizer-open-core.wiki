@@ -10,7 +10,7 @@ Before any physical interaction begins, Testergizer runs a Pre-Flight check to e
 *   **Structural Integrity**: This validates all project components against strict JSON schemas to ensure they meet the technical requirements of the system.
 
 ### 2. The 5-Layer Bitwise Matrix
-Maestro uses a proprietary bitwise routing system to move the execution thread across different architectural boundaries seamlessly.
+Testergizer uses a proprietary bitwise routing system to move the execution thread across different architectural boundaries seamlessly.
 
 | Bitwise Code | Layer | Executor | Status |
 | :--- | :--- | :--- | :--- |
@@ -21,7 +21,7 @@ Maestro uses a proprietary bitwise routing system to move the execution thread a
 | **10000** | **EMAIL** | **Addon** | **Planned** |
 
 ### 3. The "Steel Cables"
-For the UI layer ($00001$), Maestro utilizes Microsoft Playwright. We refer to it as the "Steel Cables" because it provides the structural stability required for Quality Intelligence, including native auto-waiting and atomic browser contexts.
+For the UI layer ($00001$), Testergizer utilizes Microsoft Playwright. We refer to it as the "Steel Cables" because it provides the structural stability required for Quality Intelligence, including native auto-waiting and atomic browser contexts.
 
 ### Future Capabilities: The Quality Intelligence Roadmap
 As the project moves through its beta phase, several advanced validation features are slated for the engine:
