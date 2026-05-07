@@ -2,7 +2,7 @@
 [Home](https://github.com/rundom-tech/testergizer-open-core/wiki)
 
 ### I. Foundations
-* [[The Strategic Vision and Philosophy of Testergizer Open Core (Maestro)]]
+* [[The Strategic Vision and Philosophy of Testergizer Open Core]]
 
 ### II. Core Engine Architecture
 * [[The Architecture and Core Mechanics of Testergizer's Engines]]
