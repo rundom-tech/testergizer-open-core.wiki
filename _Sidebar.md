@@ -26,3 +26,4 @@
 ### FAQ (under construction)
 * [[FAQ]]
 * [[Project Architecture & Structural Integrity]]
+* [[The Central Target Registry (CTR)]]
