@@ -20,6 +20,8 @@
 ### V. Appendices
 * [[Appendix A: The Architecture of Truth (The Rejection of DSLs)]]
 
-### Resources (under construction)
+### User Manual (under construction)
 * [[User Manual]]
+
+### FAQ (under construction)
 * [[FAQ]]
