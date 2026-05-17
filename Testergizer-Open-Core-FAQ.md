@@ -4,7 +4,6 @@ Welcome to the comprehensive Testergizer Open Core FAQ directory. This document 
 
 The topics covered include:
 
-* [[Testergizer Open Core FAQ]]
 * [[Project Architecture & Structural Integrity]]
 * [[The Central Target Registry (CTR)]]
 * [[Data Variance & Procedural Reuse]]
