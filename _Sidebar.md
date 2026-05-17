@@ -24,7 +24,7 @@
 * [[User Manual]]
 
 ### FAQ (under construction)
-* [[Testergizer Open Core FAQ]]Advanced Telemetry Metrics
+* [[Testergizer Open Core FAQ]]
 * [[Project Architecture & Structural Integrity]]
 * [[The Central Target Registry (CTR)]]
 * [[Data Variance & Procedural Reuse]]
