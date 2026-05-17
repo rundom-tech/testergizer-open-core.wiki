@@ -25,3 +25,4 @@
 
 ### FAQ (under construction)
 * [[FAQ]]
+* [[Project Architecture & Structural Integrity]]
