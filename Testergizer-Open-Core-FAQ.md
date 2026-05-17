@@ -12,6 +12,6 @@ The topics covered include:
 * [[Telemetry & Long-Term Insights]]
 * [[Advanced API Data Handling]]
 * [[Tooling Ecosystem & Roadmap]]
-
+* [[Advanced Telemetry Metrics]]
 ---
 
