@@ -20,10 +20,10 @@
 ### V. Appendices
 * [[Appendix A: The Architecture of Truth (The Rejection of DSLs)]]
 
-### User Manual (under construction)
+### Documentation
 * [[User Manual]]
 
-### FAQ (under construction)
+### FAQ
 * [[Testergizer Open Core FAQ]]
 * [[Project Architecture & Structural Integrity]]
 * [[The Central Target Registry (CTR)]]
