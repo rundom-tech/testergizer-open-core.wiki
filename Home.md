@@ -14,7 +14,7 @@ Testergizer Open Core is a scoped global package. Install the core engine follow
 
 ```bash
 npm install -g @rundom-tech/testergizer-open-core
-npx playwright install
+npm init playwright@latest
 ```
 
 ## Pre-Flight Check
